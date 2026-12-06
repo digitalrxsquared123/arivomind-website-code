@@ -7432,13 +7432,14 @@ html {
 /*****BG for service icon********/
 
 div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container div.wp-block-uagb-container.arivo-services-row-service-container > div.wp-block-uagb-container.arivo-services-row-service-container-icons-container.alignfull.uagb-is-root-container div.wp-block-uagb-container.arivo-services-row-service-container-icons-container-icon-left > figure > img {
-    background: #6ec95050;
+    /* background: #6ec95050; */
+	background: #6060BA50;
     padding: 10px;
     border-radius: 10px;
     box-sizing: content-box;
-    width: 32px;
-    height: 32px;
-    object-fit: cover;
+    width: 32px !important;
+    height: 32px !important;
+    object-fit: cover !important;
 }
 
 /******Icon container*******/
@@ -7458,12 +7459,17 @@ div.wp-block-uagb-container.arivo-services-row-service-container-icons-container
 div.entry-content.clear > div.wp-block-uagb-container.arivo-services-row.uagb-layout-grid.alignfull.uagb-is-root-container > div.uagb-container-inner-blocks-wrap > div.wp-block-uagb-container.arivo-services-row-service-container {
 	border-radius: 20px;
     padding: 25px !important;
-	background-color: #6060ba50;
+	/* background-color: #6060ba50; */
+	background-image: linear-gradient(to right, #3A81B760, #4B9F6D60);
+    background-attachment: fixed;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 div.wp-block-uagb-container.arivo-services-row-heading-container {
     border-radius: 20px;
-	background-color: #6060ba;
+	background-color: #4B9F6D;
 }
 
 div.wp-block-uagb-container.arivo-services-row-heading-container h4 {
@@ -7477,16 +7483,134 @@ div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container 
 }
 
 
+/******************++++++++++++++++++++ANIMATION FOR TEXT INSIDE HEADER IMAGE++++++++++++++++++++++++++++*********************/
+
+.ai-chip-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ai-spin-letters img {
+    transform-origin: center center;
+    animation: ksmAiSpin 4s linear infinite;
+    will-change: transform;
+}
+
+/* Optional: pause smoothly when a visitor hovers over the chip */
+.ai-chip-wrapper:hover .ai-spin-letters img {
+    animation-play-state: paused;
+}
+
+@keyframes ksmAiSpin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/***************Left and Right padding mobile***********/
+
+@media screen and (max-width: 1250px) {
+
+	article#post-12043 > div.entry-content.clear > div.wp-block-uagb-container.uagb-is-root-container {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+}
+
+}
 
 
 
+/************Services Page Responsiveness**************/
+
+@media screen and (max-width: 600px) {
+
+	div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container h1 {
+    margin-top: 0 !important;
+}
+
+}
+
+/*******Turn off the chip image mobile*********/
+
+/* @media screen and (max-width: 600px) {
+
+	div.entry-content.clear > div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container > div > div.wp-block-uagb-container.ai-chip-wrapper {
+    display: none;
+}
+
+} */
+
+/**********Spacing services container tablet**********/
+
+@media screen and (min-width: 767px) and (max-width: 976px) {
+
+	div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+}
+
+/**********Service row headers*********/
+
+@media screen and (max-width: 767px) {
+
+	div.entry-content.clear > div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container > div > div.wp-block-uagb-container.arivo-services-row-heading-container > div > h4 {
+    margin-top: 0 !important;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+}
+
+/***************Turn off wrap on the service box icons row***********/
+
+div.entry-content.clear > div.wp-block-uagb-container.arivo-services-row.uagb-layout-grid.alignfull.uagb-is-root-container > div > div.wp-block-uagb-container.arivo-services-row-service-container > div.wp-block-uagb-container.arivo-services-row-service-container-icons-container.alignfull.uagb-is-root-container > div {
+    flex-wrap: nowrap;
+}
 
 
+/*****Lining up header text and image mobile********/
 
 
+div.entry-content.clear > div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container > div {
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
 
 
+@media screen and (max-width: 767px) {
 
+	div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container {
+    padding-bottom: 10px !important;
+    padding-top: 10px !important;
+}
+
+}
+
+div.entry-content.clear > div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container > div > div.wp-block-uagb-container > div > h1 {
+    display: flex;
+}
+
+@media screen and (max-width: 390px) {
+
+	div.entry-content.clear > div.wp-block-uagb-container.arivo-services-header.alignfull.uagb-is-root-container > div > div.wp-block-uagb-container > div > h1 {
+		font-size: 28px;
+	}
+}
+
+@media screen and (min-width: 550px) and (max-width: 600px) {
+
+	div.entry-content.clear > div.wp-block-uagb-container.alignfull.uagb-is-root-container > div > div > h2 {
+    margin-top: 0 !important;
+}
+
+}
 
 
 
