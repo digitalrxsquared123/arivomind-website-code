@@ -7707,36 +7707,37 @@ div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
 
 /*********************Gear Wheel Animation on Hero Banner Service Page NEW WITH GEAR WHILE INSIDE BG IMAGE************/
 
-
-/* Container = background image */
+/* ===== Gear chip: container with background image ===== */
 .wp-block-uagb-container.ai-chip-wrapper {
-  position: relative;
+  position: relative !important;
   width: 150px !important;
   height: 130px !important;
   min-height: 0 !important;
   padding: 0 !important;
-  background-image: url('https://arivomind.com/wp-content/uploads/2026/12/gear-scene-bg.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+  overflow: visible !important;
+  background-image: url('https://arivomind.com/wp-content/uploads/2026/12/gear-scene-bg-1.png') !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
 }
 
-/* Gear holder: sets the position, stays still, holds the shadow */
+/* ===== Gear holder: sets position, stays still, holds the shadow ===== */
 .ai-chip-wrapper .ai-spin-letters {
-  position: absolute;
-  left: 46.3%;        /* centre of the gear, left to right */
-  top: 16%;           /* centre of the gear, top to bottom */
-  transform: translate(-50%, -50%);
+  position: absolute !important;
+  left: 76px !important;
+  top: 23px !important;
+  width: 36px !important;
   margin: 0 !important;
-  width: 48px;
+  transform: none !important;
   filter: drop-shadow(-1px 1px 0 #b9bfcc);
 }
 
-/* The gear itself: spins */
+/* ===== The gear image: spins ===== */
 .ai-chip-wrapper .ai-spin-letters img {
   display: block;
-  width: 48px !important;
-  height: 48px !important;
+  width: 36px !important;
+  height: 36px !important;
+  max-width: none !important;
   animation: gear-spin 8s linear infinite;
 }
 
@@ -7744,13 +7745,10 @@ div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
   to { transform: rotate(360deg); }
 }
 
+/* ===== Turn off spinning for visitors who prefer less motion ===== */
 @media (prefers-reduced-motion: reduce) {
-  .ai-chip-wrapper .ai-spin-letters img { animation: none; }
+  .ai-chip-wrapper .ai-spin-letters img {
+    animation: none;
+  }
 }
-
-
-
-
-
-
 
