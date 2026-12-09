@@ -7486,9 +7486,9 @@ div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container 
 }
 
 
-/******************++++++++++++++++++++ANIMATION FOR TEXT INSIDE HEADER IMAGE++++++++++++++++++++++++++++*********************/
+/******************++++++++++++++++++++ANIMATION FOR TEXT INSIDE HEADER IMAGE --OLD-- WITH AI LETTERS INSIDE CHIP++++++++++++++++++++++++++++*********************/
 
-.ai-chip-wrapper {
+/* .ai-chip-wrapper {
     position: relative;
     display: flex;
     align-items: center;
@@ -7499,10 +7499,10 @@ div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container 
     transform-origin: center center;
     animation: ksmAiSpin 4s linear infinite;
     will-change: transform;
-}
+} */
 
 /* Optional: pause smoothly when a visitor hovers over the chip */
-.ai-chip-wrapper:hover .ai-spin-letters img {
+/* .ai-chip-wrapper:hover .ai-spin-letters img {
     animation-play-state: paused;
 }
 
@@ -7513,7 +7513,7 @@ div.wp-block-uagb-container.arivo-services-row.alignfull.uagb-is-root-container 
     to {
         transform: rotate(360deg);
     }
-}
+} */
 
 /***************Left and Right padding mobile***********/
 
@@ -7705,8 +7705,48 @@ div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
 }
 
 
+/*********************Gear Wheel Animation on Hero Banner Service Page NEW WITH GEAR WHILE INSIDE BG IMAGE************/
 
 
+/* Container = background image */
+.wp-block-uagb-container.ai-chip-wrapper {
+  position: relative;
+  width: 150px !important;
+  height: 130px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  background-image: url('https://arivomind.com/wp-content/uploads/2026/12/gear-scene-bg.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Gear holder: sets the position, stays still, holds the shadow */
+.ai-chip-wrapper .ai-spin-letters {
+  position: absolute;
+  left: 46.3%;        /* centre of the gear, left to right */
+  top: 16%;           /* centre of the gear, top to bottom */
+  transform: translate(-50%, -50%);
+  margin: 0 !important;
+  width: 48px;
+  filter: drop-shadow(-1px 1px 0 #b9bfcc);
+}
+
+/* The gear itself: spins */
+.ai-chip-wrapper .ai-spin-letters img {
+  display: block;
+  width: 48px !important;
+  height: 48px !important;
+  animation: gear-spin 8s linear infinite;
+}
+
+@keyframes gear-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-chip-wrapper .ai-spin-letters img { animation: none; }
+}
 
 
 
