@@ -7700,12 +7700,13 @@ div.entry-content.clear > div.wp-block-uagb-container.alignfull.uagb-is-root-con
 
 div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
     /* background: linear-gradient(90deg, #ffffff 0%, #f1f0fb 35%, #211b7230 35%, #211b7280 50%, #211b7290 75%, #211b72 95%); */
-	background: linear-gradient(90deg, #ffffff 0%, #f1f0fb 15%, #211b7205 25%, #211b7210 40%, #211b7280 60%, #211b7290 70%, #211b72 95%);
+	/* background: linear-gradient(90deg, #ffffff 0%, #f1f0fb 15%, #211b7205 25%, #211b7210 40%, #211b7280 60%, #211b7290 70%, #211b72 95%); */
+	background: linear-gradient(90deg, #ffffff 0%, #f1f0fb 15%, #4a42c005 25%, #4a42c010 40%, #4a42c080 60%, #4a42c090 70%, #4a42c0 95%);
 
 }
 
 
-/*********************Gear Wheel Animation on Hero Banner Service Page NEW WITH GEAR WHILE INSIDE BG IMAGE************/
+/*********************++++++++++++++++++NEW Gear Wheel Animation on Hero Banner Service Page NEW WITH GEAR WHILE INSIDE BG IMAGE+++++++++++++************/
 
 /* ===== Gear chip: container with background image ===== */
 .wp-block-uagb-container.ai-chip-wrapper {
@@ -7724,7 +7725,7 @@ div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
 /* ===== Gear holder: sets position, stays still, holds the shadow ===== */
 .ai-chip-wrapper .ai-spin-letters {
   position: absolute !important;
-  left: 76px !important;
+  left: 86px !important;
   top: 23px !important;
   width: 36px !important;
   margin: 0 !important;
@@ -7750,5 +7751,30 @@ div.wp-block-uagb-container.arivo-services-header.uagb-is-root-container {
   .ai-chip-wrapper .ai-spin-letters img {
     animation: none;
   }
+}
+
+@media screen and (max-width: 500px) {
+.ai-chip-wrapper .ai-spin-letters {
+  left: 66px !important;
+}
+
+}
+
+/****Space below blog container service pg***/
+
+div.wp-block-uagb-container.arivomind-blog-container.arivo-service-pg-blog.container.alignfull.uagb-is-root-container {
+    padding-bottom: 50px !important;
+}
+
+/*********Add box shadow to service row headers*******/
+
+
+div.wp-block-uagb-container.arivo-services-row-heading-container {
+    box-shadow: 0 4px 12px #00000080 !important;
+	border: 3px solid #d3d3d3;
+}
+
+div.wp-block-uagb-container.arivo-services-row-heading-container h4 {
+    font-size: 1.75rem;
 }
 
